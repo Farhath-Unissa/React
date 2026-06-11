@@ -1,0 +1,16 @@
+.movie-banner {
+  max-width: 700px;
+  margin: 80px auto;
+  padding: 30px;
+  text-align: center;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+}
+
+h1 {
+  color: darkblue;
+}
+
+p {
+  font-size: 18px;
+}

@@ -1,0 +1,45 @@
+.posts {
+  text-align: center;
+  padding: 20px;
+}
+
+.posts h1 {
+  color: darkgreen;
+  margin-bottom: 30px;
+}
+
+.post-card {
+  width: 320px;
+  margin: 20px auto;
+  padding: 15px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.post-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.post-card p {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.post-card button {
+  padding: 8px 15px;
+  font-size: 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.post-card button:hover {
+  background-color: #45a049;
+}
